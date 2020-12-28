@@ -30,3 +30,6 @@ https://blog.csdn.net/chiyan5284/article/details/100650055?utm_medium=distribute
 https://developers.weixin.qq.com/community/develop/doc/000068b497cfc00619b7bcfdc51004
 https://juejin.im/post/5de086ade51d4532fc2d6407
 * 网友开源的版本：https://github.com/zhangs3721/wx_jsencrypt
+
+## 刘海屏适配
+* 获取通过 `getSystemInfoSync()`, 获取 `safearea` 信息
